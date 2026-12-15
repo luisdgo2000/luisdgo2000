@@ -1,0 +1,106 @@
+{
+  "username": "luisdgo2000",
+  "name": "LUIS",
+  "role": "Data Engineer | AI Engineering | Automation & Cloud",
+  "location": "Costa Rica",
+  "about": [
+    {
+      "message": "Building AI agents for data engineering workflows",
+      "date": "now"
+    },
+    {
+      "message": "Exploring harness engineering, MCP and LLM orchestration",
+      "date": "current"
+    },
+    {
+      "message": "Designing lakehouse and Data Vault 2.0 solutions",
+      "date": "current"
+    },
+    {
+      "message": "Automating SQL, data quality and cloud FinOps",
+      "date": "ongoing"
+    },
+    {
+      "message": "Started my professional data engineering journey",
+      "date": "Sep 2025"
+    }
+  ],
+  "stack": [
+    "Python",
+    "SQL Server",
+    "Databricks",
+    "Azure",
+    "Apache Spark",
+    "Delta Lake",
+    "Git",
+    "GitHub",
+    "MCP",
+    "Data Vault 2.0",
+    "SSIS",
+    "Power BI",
+    "Azure DevOps",
+    "LLM Agents"
+  ],
+  "projects": [
+    {
+      "name": "Discovery Agents",
+      "url": "https://github.com/luisdgo2000/discovery-agents",
+      "description": "Evidence-driven discovery for data projects.",
+      "language": "Python",
+      "tags": [
+        "Agents",
+        "Governance",
+        "Discovery"
+      ]
+    },
+    {
+      "name": "SprintScribe",
+      "url": "https://github.com/luisdgo2000/sprintscribe",
+      "description": "Turn sprint discussions into actionable work.",
+      "language": "Python",
+      "tags": [
+        "AI",
+        "Azure Boards"
+      ]
+    },
+    {
+      "name": "MGeller",
+      "url": "https://github.com/luisdgo2000/mgeller-change-integrity",
+      "description": "Validate change integrity across data products.",
+      "language": "Python",
+      "tags": [
+        "Data Quality",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Genie Under Pressure",
+      "url": "https://github.com/luisdgo2000/genie-under-pressure",
+      "description": "Workshop reference: AI-assisted SQL migration.",
+      "language": "SQL",
+      "tags": [
+        "Learning",
+        "Databricks"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/luisdgo2000"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/luis-diego-rodriguez-oviedo-239035214/"
+    },
+    {
+      "name": "Instagram",
+      "url": ""
+    },
+    {
+      "name": "Email",
+      "url": ""
+    }
+  ],
+  "avatar": "profile/avatar.jpg"
+}
